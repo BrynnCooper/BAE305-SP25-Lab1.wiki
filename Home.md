@@ -16,8 +16,8 @@ The goal of this lab is to learn hot to operate different pieces of electronic t
 This lab included minimal assembly procedures, since the purpose was to use and read the different testing equipment. 
 
 Testing the Resistors and Capacitors using the DMM: 
-1. Attach the red wire to one terminal of the resistor/capacitor
-2. Attach the black wire to the other terminal of the resistor/capacitor
+1. Attach the red wire of the DMM to one terminal of the resistor/capacitor
+2. Attach the black wire of the DMM to the other terminal of the resistor/capacitor
 
 Setting up the D.C Power supply
 1. We began this task by setting the output current to a minimum. 
@@ -57,9 +57,19 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+
+Discussion Question 1: Do the instruments agree with each other? Why?
+
+The instruments almost agree with each other because no power supply is perfect, so the output value will always be slightly different than what it says it is supplying. This is why it is important to measure values in circuits. 
+
+Discussion Question 2: Do the instruments agree? Why?
+
+Yes, the instruments agree. The square method was the most inaccurate, but all measurement styles fell between the tolerance range. This is because the function generator is supplying the power and the oscilloscope and DMM are reading this power, so the only difference between these values is the error in each measurement tool. The method of squares was the least accurate because it relies on calculating rough estimates instead of exact readings. 
+
+
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
