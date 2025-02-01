@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
 * By: Elizabeth Frericks and Brynn Cooper
-* Date Submitted: 
+* Date Submitted: 2/3/2025
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
