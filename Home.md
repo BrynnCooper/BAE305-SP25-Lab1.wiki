@@ -45,11 +45,15 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |Brown, black, red, gold|100|99.2|Yes|
 |Brown, black, blue, gold|10M|10.09M|Yes|
 2. The results obtained for step 1.2 of this lab are shown in the table below.
+
 **Capacitor Values Table**
+
 |Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
 |----------|----------|----------|
+|0.001|0.00105|Yes|
+|2.2*10^-5|3.3*10^-4|No|
 |1|1.05|Yes|
-|0.0002|0.032|No|
+|100000|105000|Yes|
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
