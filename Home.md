@@ -1,7 +1,7 @@
-Welcome to the BAE305-SP25-Lab1 wiki!
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
 # Lab 1 – Well-Equipped
-* By: Carlos Jarro and Anna Conda
+* By: Elizabeth Frericks and Brynn Cooper
+* Date Submitted: 
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
@@ -74,6 +74,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |----------|----------|----------|
 |100K|99.89K|Yes|
 |21|45|No|
+
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
