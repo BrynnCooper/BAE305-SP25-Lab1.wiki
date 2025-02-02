@@ -81,7 +81,26 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |2.2*10^-5|3.3*10^-4|No|
 |1|1.05|Yes|
 |100000|105000|Yes|
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+
+3. The results obtained for step 1.3 of this lab are shown in the table below.
+**D.C. Power Supply Readings (V)**
+|Expected Value|Actual Value|
+|-------------|-------------|
+|1.5|1.498|
+|7|7.00|
+|12|11.99|
+|3.3|3.418|
+|5|5.218|
+|12|12.06|
+
+2. The results obtained for step 1.4 of this lab are shown in the table below.
+**Resistor Values Table**
+|Color Code|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
+|----------|----------|----------|----------|
+|Brown, green, black, gold|15|15.2|Yes|
+|Green, blue, red, gold|5600|5602|Yes|
+|Brown, black, red, gold|100|99.2|Yes|
+|Brown, black, blue, gold|10M|10.09M|Yes|
 
 # Discussion
 
