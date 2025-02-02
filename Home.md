@@ -82,8 +82,8 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |1|1.05|Yes|
 |100000|105000|Yes|
 3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
 Discussion Question 1: Do the instruments agree with each other? Why?
 
@@ -93,9 +93,7 @@ Discussion Question 2: Do the instruments agree? Why?
 
 Yes, the instruments agree. The square method was the most inaccurate, but all measurement styles fell between the tolerance range. This is because the function generator is supplying the power and the oscilloscope and DMM are reading this power, so the only difference between these values is the error in each measurement tool. The method of squares was the least accurate because it relies on calculating rough estimates instead of exact readings. 
 
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+One thing that we changed in this lab that had an impact on the results was to untangle the wires on the DMM and make sure everything was properly pushed down. This changed our DMM readings slightly and made them more accurate. We also attempted the function generator “counting squares method” and “cursor method” to the most accurate number, but do realize that there is random error present as we could not get the cursor exactly to the center of each peak. The results of these discussion questions highlight that while these methods are very close to exact measurements, every way of measuring has some error present that has to be accounted for.
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
