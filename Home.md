@@ -5,7 +5,7 @@
 
 # Summary
 
-The goal of this lab is to learn hot to operate different pieces of electronic testing equipment. We measured resistance, capacitance, and voltage using the oscilloscope, function generator, and digital multimeter. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn how to operate different pieces of electronic testing equipment. We measured resistance, capacitance, and voltage using the oscilloscope, function generator, and digital multimeter. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
 
