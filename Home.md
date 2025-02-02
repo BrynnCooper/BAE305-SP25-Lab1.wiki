@@ -56,10 +56,10 @@ DC Power Supply:
 * To measure the value of the 3.3 / 5V and 12V outputs, change the positive terminal DC to the marked 3.3 / 5V or 12 V output, making sure the switch on the back of the DC is switched to the wanted value. See the measured value on the DMM.
 
 Function Generator:
-* To measure the amplitude and frequency of the wave using the “counting squares” method, we counted the squares on the oscilloscope screen from top peak to bottom peak vertically for amplitude. For frequency, we counted the squares from peak to peak horizontally and found the inverse. Then, we measured the distance of the square using the cursor feature, finding both sides of the square to be 5V. 
-* To measure the amplitude and frequency of the wave using the moveable cursor method, we moved the cursor from the top peak and then to the bottom peak, adding the two voltage values together. To measure the frequency, we moved the cursor from one peak to the next peak horizontally, subtracting these values and finding the inverse.
-* To measure the amplitude and frequency of the wave using the measurement features of the oscilloscope, we simply looked at the bottom left measurement box and noted the values.
-* To measure the amplitude and frequency of the wave using the Fluke DMM, we connected the red wire of the DMM to one side of the 10KΩ and the black wire of the DMM to the other side. To find amplitude we set the DMM to the voltage setting and multiplied the value by the sqrt(2) times 2. For frequency, we set the DMM to the Hz setting and noted the value.
+* To measure the sine wave using the “counting squares” method, we counted the squares on the oscilloscope screen from top peak to bottom peak vertically for amplitude. For frequency, we counted the squares from peak to peak horizontally and found the inverse. Then, we measured the distance of the square using the cursor feature, finding both sides of the square to be 5V. 
+* To measure the sine wave using the moveable cursor method, we moved the cursor from the top peak and then to the bottom peak, adding the two voltage values together. To measure the frequency, we moved the cursor from one peak to the next peak horizontally, subtracting these values and finding the inverse.
+* To measure the sine wave using the measurement features of the oscilloscope, we simply looked at the bottom left measurement box and noted the amplitude and frequency.
+* To measure the sine wave using the Fluke DMM, we connected the red wire of the DMM to one side of the 10KΩ and the black wire of the DMM to the other side. To find amplitude we set the DMM to the voltage setting and multiplied the value by the sqrt(2) times 2. For frequency, we set the DMM to the Hz setting and noted the value.
 
 
 # Test Results
