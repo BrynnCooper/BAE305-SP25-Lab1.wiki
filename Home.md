@@ -92,6 +92,15 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |3.3|3.418|
 |5|5.218|
 |12|12.06|
+**D.C. Power Supply Readings (V)**
+| Expected Value | Actual Value |
+| ------------- | ------------- |
+| 1.5 | 1.498  |
+| 7  | 7.00  |
+| 12  | 11.99  |
+| 3.3  | 3.418  |
+| 5  | 5.218  |
+| 12  | 12.06  |
 
 2. The results obtained for step 1.4 of this lab are shown in the table below.
 **Resistor Values Table**
