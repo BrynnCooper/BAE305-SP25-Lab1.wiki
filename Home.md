@@ -23,6 +23,16 @@ Setting up the D.C Power supply
 1. We began this task by setting the output current to a minimum. 
 2. Next, we set the voltage to 1.5V, then 7.0V, then 12.0V to be tested by the DMM. 
 3. We set the front dial to read D.C voltage. 
+4. Connect the black wire on the DMM to the ground terminal of the DC power supply
+5. Connect the red wire on the DMM to the positive terminal of the DC Power supply
+
+Setting up the Function Generator
+1. Connect a 10KΩ to the output of the Function Generator
+2. Set the FG to produce a 2kHz sine wave of maximum amplitude
+3. Observe the signal with the oscilloscope
+4. Use cursor settings and on-screen settings to find information
+5. Attach Fluke DMM red wire and black wire to opposite sides of the resistor to find information
+
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -31,9 +41,26 @@ Setting up the D.C Power supply
 4. Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+
+Resistance: 
+* To find the expected value of each resistor, compare the colors of each of the four resistors to the “Resistor Color Code” Table provided in the Lab 1 directions. 
+* To receive the measured value of each resistor, place the red and black wire of the DMM on the resistor and see the value.
+* To calculate the minimum and maximum values of each resistor, multiply the measured value by the expected plus-or-minus tolerance value.
+
+Capacitance:
+* To find the expected capacitance values, compare the provided markings on each capacitor head to the capacitor calculation guide provided in the Lab 1 directions. 
+* To receive the measured value of each capacitor, place the red and black wire of the DMM on the capacitor and see the value in Farads.
+
+DC Power Supply:
+* To find the voltage values on the DC Power supply, plug the red wire of the DMM into the positive DC terminal and the black wire of the DMM into the negative DC terminal and set the voltage value to the desired value. See the measured value on the DMM.
+* To measure the value of the 3.3 / 5V and 12V outputs, change the positive terminal DC to the marked 3.3 / 5V or 12 V output, making sure the switch on the back of the DC is switched to the wanted value. See the measured value on the DMM.
+
+Function Generator:
+* To measure the amplitude and frequency of the wave using the “counting squares” method, we counted the squares on the oscilloscope screen from top peak to bottom peak vertically for amplitude. For frequency, we counted the squares from peak to peak horizontally and found the inverse. Then, we measured the distance of the square using the cursor feature, finding both sides of the square to be 5V. 
+* To measure the amplitude and frequency of the wave using the moveable cursor method, we moved the cursor from the top peak and then to the bottom peak, adding the two voltage values together. To measure the frequency, we moved the cursor from one peak to the next peak horizontally, subtracting these values and finding the inverse.
+* To measure the amplitude and frequency of the wave using the measurement features of the oscilloscope, we simply looked at the bottom left measurement box and noted the values.
+* To measure the amplitude and frequency of the wave using the Fluke DMM, we connected the red wire of the DMM to one side of the 10KΩ and the black wire of the DMM to the other side. To find amplitude we set the DMM to the voltage setting and multiplied the value by the sqrt(2) times 2. For frequency, we set the DMM to the Hz setting and noted the value.
+
 
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
