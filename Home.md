@@ -33,7 +33,6 @@ Setting up the Function Generator
 4. Use cursor settings and on-screen settings to find information
 5. Attach Fluke DMM red wire and black wire to opposite sides of the resistor to find information
 
-
 # Test Equipment
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
@@ -61,7 +60,7 @@ Function Generator:
 * To measure the sine wave using the measurement features of the oscilloscope, we simply looked at the bottom left measurement box and noted the amplitude and frequency.
 * To measure the sine wave using the Fluke DMM, we connected the red wire of the DMM to one side of the 10KΩ and the black wire of the DMM to the other side. To find amplitude we set the DMM to the voltage setting and multiplied the value by the sqrt(2) times 2. For frequency, we set the DMM to the Hz setting and noted the value.
 
-Function Generator Output: 
+Oscilloscope Output: 
 ![image](https://github.com/user-attachments/assets/b7837c0f-1c5b-433d-8818-188f0bb39a08)
 
 
